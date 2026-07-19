@@ -26,6 +26,6 @@ go.work.sum
 
 # Editor/IDE
 .idea
-.idea/*
+*/.idea
 .vscode/
 /utils/.env.json
